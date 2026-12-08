@@ -19,11 +19,16 @@ Useful links:
 
 }
 \author{
-\strong{Maintainer}: Markus Bjermeland \email{markus@odds-api.io}
+\strong{Maintainer}: Markus \email{markus@odds-api.io}
 
 Authors:
 \itemize{
-  \item Markus Bjermeland \email{markus@odds-api.io}
+  \item Markus \email{markus@odds-api.io}
+}
+
+Other contributors:
+\itemize{
+  \item Outlier AS [copyright holder, funder]
 }
 
 }
