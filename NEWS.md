@@ -1,3 +1,7 @@
+# oddsapiio 0.2.2
+
+* Documentation: updated the bookmaker names used in examples. Coverage is now 500+ bookmakers and 37 sports.
+
 # oddsapiio 0.2.1
 
 * Documentation: `oa_markets()`, `oa_odds()` and `oa_bookmakers()` link to the public market reference (<https://odds-api.io/markets>) and bookmaker coverage pages.
