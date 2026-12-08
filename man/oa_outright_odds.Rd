@@ -30,7 +30,7 @@ dead-heat rules; Top N (Incl. Ties) pays a boundary tie in full.
 \examples{
 \dontrun{
 golf <- oa_outrights("golf")
-odds <- oa_outright_odds(golf$id[1], c("DraftKings", "Betfair Exchange"))
+odds <- oa_outright_odds(golf$id[1], c("FanDuel", "Betfair Exchange"))
 subset(odds, market == "Winner")
 }
 }

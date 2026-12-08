@@ -105,7 +105,7 @@ oa_grade(data.frame(eventId = ids[1], market = "Spread", side = "home",
 
 # Outrights (golf, Outrights add-on)
 golf <- oa_outrights("golf", league = "pga-tour")
-oa_outright_odds(golf$id[1], c("DraftKings", "Betfair Exchange"))
+oa_outright_odds(golf$id[1], c("FanDuel", "Betfair Exchange"))
 oa_outright_results(golf$id[1])
 ```
 
