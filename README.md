@@ -156,6 +156,8 @@ Errors keep the API's own message (for example the Outrights add-on notice or th
 
 MIT
 
+Odds-API.io is an independent data service, not affiliated with, endorsed or sponsored by any bookmaker. Bookmaker names identify the source of the prices and belong to their owners.
+
 ## Citation
 
 If you use this package in research or a publication, please cite it. Citation metadata is in [CITATION.cff](https://github.com/odds-api-io/odds-api-r/blob/main/CITATION.cff) (GitHub renders a "Cite this repository" button from it).
