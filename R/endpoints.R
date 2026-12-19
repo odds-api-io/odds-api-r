@@ -259,7 +259,7 @@ oa_event <- function(event_id, api_key = NULL) {
 }
 
 oa_id_path <- function(prefix, id) {
-  paste0(prefix, "/", utils::URLencode(as.character(id), reserved = TRUE))
+  paste0(prefix, "/", utils::URLencode(oa_id_string(id), reserved = TRUE))
 }
 
 #' List participants (teams and players)

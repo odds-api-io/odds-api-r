@@ -22,7 +22,18 @@ oa_optional_key <- function(api_key = NULL) {
 `%||%` <- function(x, y) if (is.null(x)) y else x
 
 oa_collapse <- function(x) {
-  if (is.null(x)) NULL else paste(x, collapse = ",")
+  if (is.null(x)) NULL else paste(oa_id_string(x), collapse = ",")
+}
+
+oa_id_string <- function(x) {
+  if (is.character(x)) {
+    return(x)
+  }
+  if (is.factor(x)) {
+    return(as.character(x))
+  }
+  vapply(x, format, character(1), scientific = FALSE, trim = TRUE,
+         digits = 15, USE.NAMES = FALSE)
 }
 
 oa_flag <- function(x) {
